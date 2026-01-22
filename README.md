@@ -1,4 +1,4 @@
-# Real-Time YOLO Object Detection with Webcam 🎥🤖
+# Real-Time YOLO Object Detection with Webcam 🎥
 
 A Python project that performs **real-time object detection** using your webcam and the **YOLO (You Only Look Once)** model from the **Ultralytics** library. The system detects objects live, draws bounding boxes with labels and confidence scores, and displays real-time FPS.
 
@@ -16,6 +16,13 @@ A Python project that performs **real-time object detection** using your webcam 
 - Clean and beginner-friendly code structure
 
 ---
+
+## 🛠 Installation
+
+To install the required packages, run:
+
+```bash
+pip install -r requirements.txt
 
 
 
